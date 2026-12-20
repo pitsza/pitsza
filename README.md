@@ -1,13 +1,13 @@
 <div align="center">
 
-# hey, I'm Leonardo 
+# hey, I'm Leonardo ⚡
 
-**testnet tooling & on-chain experiments · building in public **
+**testnet tooling & on-chain experiments · building in public ⚡**
 
 [![Open Source](https://img.shields.io/badge/Open_Source-%E2%9D%A4-black?style=for-the-badge&logo=open-source-initiative&logoColor=white)](https://github.com/pitsza?tab=repositories)
 [![Building in Public](https://img.shields.io/badge/Building_in_Public-%E2%9A%A1-ffd32a?style=for-the-badge&logo=github&logoColor=black)](https://github.com/pitsza)
 [![Twitter](https://img.shields.io/badge/X-@leonardo__evmacc-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/leonardo_evmacc)
-[![Discord](https://img.shields.io/badge/Discord-leonardo-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/852706210732834836)
+[![Discord](https://img.shields.io/badge/Discord-leonardo__real-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/852706210732834836)
 
 </div>
 
@@ -70,6 +70,6 @@
 **📫 Reach me**
 
 [![X](https://img.shields.io/badge/%40leonardo__evmacc-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/leonardo_evmacc)
-[![Discord](https://img.shields.io/badge/leonardo-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/852706210732834836)
+[![Discord](https://img.shields.io/badge/leonardo__real-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/852706210732834836)
 
 </div>
