@@ -2,7 +2,7 @@
 
 # hey, I'm Leonardo ⚡
 
-**Web3 & EVM developer · testnet tooling, airdrop checkers & on-chain experiments**
+**testnet tooling & on-chain experiments · building in public ⚡**
 
 [![Open Source](https://img.shields.io/badge/Open_Source-%E2%9D%A4-black?style=for-the-badge&logo=open-source-initiative&logoColor=white)](https://github.com/pitsza?tab=repositories)
 [![Building in Public](https://img.shields.io/badge/Building_in_Public-%E2%9A%A1-ffd32a?style=for-the-badge&logo=github&logoColor=black)](https://github.com/pitsza)
