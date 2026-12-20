@@ -1,8 +1,8 @@
+<p align="center">
+  <img src="assets/galaxy-header.svg" alt="hey, I'm Leonardo ⚡ — testnet tooling &amp; on-chain experiments · building in public" width="100%" />
+</p>
+
 <div align="center">
-
-# hey, I'm Leonardo ⚡
-
-**testnet tooling & on-chain experiments · building in public**
 
 [![Open Source](https://img.shields.io/badge/Open_Source-%E2%9D%A4-black?style=for-the-badge&logo=open-source-initiative&logoColor=white)](https://github.com/pitsza?tab=repositories)
 [![Building in Public](https://img.shields.io/badge/Building_in_Public-%E2%9A%A1-ffd32a?style=for-the-badge&logo=github&logoColor=black)](https://github.com/pitsza)
@@ -11,7 +11,9 @@
 
 </div>
 
----
+<p align="center">
+  <img src="assets/gradient-divider.svg" alt="" width="100%" height="8" />
+</p>
 
 ## 📊 Profile UI
 
@@ -36,7 +38,9 @@
 </tr>
 </table>
 
----
+<p align="center">
+  <img src="assets/gradient-divider.svg" alt="" width="100%" height="8" />
+</p>
 
 ## 🛠️ Tech Toolbox
 
@@ -51,7 +55,9 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
----
+<p align="center">
+  <img src="assets/gradient-divider.svg" alt="" width="100%" height="8" />
+</p>
 
 ## 📦 Open Source
 
@@ -63,7 +69,9 @@
 | [**thedaks**](https://github.com/pitsza/thedaks) | — | Public collection repo |
 | [**pun_idgun**](https://github.com/pitsza/pun_idgun) | — | Easily find out what object you are aiming at (fork) |
 
----
+<p align="center">
+  <img src="assets/gradient-divider.svg" alt="" width="100%" height="8" />
+</p>
 
 <div align="center">
 
