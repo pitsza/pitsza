@@ -58,12 +58,10 @@
 | Repo | Lang | What it does |
 | --- | --- | --- |
 | [**arc-terminal**](https://github.com/pitsza/arc-terminal) | TypeScript | A Node watcher and wallet activity terminal for Arc Testnet |
-| [**loaf_housing**](https://github.com/pitsza/loaf_housing) | Lua | M3 envanter uyumlu mobilyalı ev scripti |
+| [**loaf_housing**](https://github.com/pitsza/loaf_housing) | Lua | Furnished house script compatible with M3 inventory |
 | [**nfttrait**](https://github.com/pitsza/nfttrait) | TypeScript | NFT trait tooling |
 | [**thedaks**](https://github.com/pitsza/thedaks) | — | Public collection repo |
 | [**pun_idgun**](https://github.com/pitsza/pun_idgun) | — | Easily find out what object you are aiming at (fork) |
-
-> 💡 Yeni açık kaynak projeler burada listelenecek — her şeyi `pitsza` hesabında topluyorum.
 
 ---
 
@@ -73,7 +71,5 @@
 
 [![X](https://img.shields.io/badge/%40leonardo__evmacc-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/leonardo_evmacc)
 [![Discord](https://img.shields.io/badge/leonardo-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/852706210732834836)
-
-<sub>Made with ❤️ in public · Everything I build is open source</sub>
 
 </div>
